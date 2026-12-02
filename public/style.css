@@ -1,0 +1,50 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #1b1d2a;
+  color: #f2f2f2;
+  margin: 0;
+  padding: 24px;
+}
+.hidden { display: none !important; }
+.screen { max-width: 520px; margin: 0 auto; }
+h1 { margin-top: 0; }
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #7c5cff;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+button.secondary { background: #3a3d52; }
+button.big { width: 100%; padding: 16px; font-size: 18px; margin-top: 20px; }
+button.danger { background: #d9534f; }
+.create button { width: 100%; }
+ul { list-style: none; padding: 0; }
+#roomList li {
+  background: #262a3d;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+#roomList li:hover { background: #303550; }
+.people li {
+  background: #262a3d;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+}
+.people li.talking { border: 2px solid #4ade80; }
+#status { color: #aaa; min-height: 20px; }

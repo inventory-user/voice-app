@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Rooms</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Screen 1: lobby (list of rooms) -->
+  <div id="lobby" class="screen">
+    <h1>Voice Rooms</h1>
+    <input id="nameInput" placeholder="Your name" maxlength="30" />
+    <div class="create">
+      <input id="titleInput" placeholder="Room title (e.g. Late night talk)" maxlength="60" />
+      <button id="createBtn">Start a room</button>
+    </div>
+    <h2>Live rooms</h2>
+    <ul id="roomList"></ul>
+  </div>
+
+  <!-- Screen 2: inside a room -->
+  <div id="room" class="screen hidden">
+    <button id="leaveBtn" class="secondary">← Leave room</button>
+    <h1 id="roomTitle"></h1>
+    <h2>On stage (can talk)</h2>
+    <ul id="speakers" class="people"></ul>
+    <h2>Audience (listening)</h2>
+    <ul id="listeners" class="people"></ul>
+    <button id="micBtn" class="big">Grab the mic</button>
+    <p id="status"></p>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
